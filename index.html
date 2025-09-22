@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur En Morse</title>
+    <link rel="stylesheet" href="style/convertisseur.css">
+</head>
+<body>
+    <h1>Convertisseur Texte en code aléatoire</h1>
+    <p> Il s'agit d'un code aléatoire que j'ai généré.</p>
+    <textarea id="inputText" placeholder="Entrez du texte ou du code ici..."></textarea>
+    <br>
+    <div class="bouton">
+    <button class="convencode" onclick="convertToCode()">Convertir en Code</button>
+    <button class="conventexte" onclick="convertToText()">Convertir en Texte</button>
+    </div>
+    <div class="output" id="output"></div>
+
+    <script src="scripts/convertisseur.js"></script>
+</body>
+</html>
